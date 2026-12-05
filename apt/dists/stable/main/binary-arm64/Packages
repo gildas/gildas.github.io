@@ -35,20 +35,20 @@ MD5sum: 10dbb985931db6615eab9c19c44f7e74
 Description: lv is a logviewer for bunyan and pino logger.
 
 Package: gitflow-hooks
-Version: 1.6.0-1
+Version: 1.7.0-1
 Architecture: arm64
 Homepage: https://github.com/gildas/gitflow-hooks
 Maintainer: Gildas Cherruel <gildas@breizh.org>
-Installed-Size: 2403
+Installed-Size: 2470
 Depends: bash, git
 Recommends: git-flow
 Priority: optional
 Section: vcs
-Filename: pool/main/g/gitflow-hooks/gitflow-hooks_1.6.0-1_arm64.deb
-Size: 698356
-SHA256: 34c3672ce41ed726f692a83991dfcd26e6fd4e590d6693abf1227df1420052de
-SHA1: 50ad54f490177ccf839d1e16369b016a45cd5a7e
-MD5sum: cdd08f58d0911680e878a49b6d972e3d
+Filename: pool/main/g/gitflow-hooks/gitflow-hooks_1.7.0-1_arm64.deb
+Size: 711432
+SHA256: 0216c3bf8d192e0a1db802879b368286f0910afa5fc8240290823b196e5476ca
+SHA1: 82b664ed739d7c2e8ee0f35cc5a3d0bdd77bf3e5
+MD5sum: 8b7121539dc15b85833439617804c426
 Description: Installs git flow (AVH edition) hooks in git repositories
  hook-it injects git flow (AVH edition) hooks in git repositories: version
  bumping, pull requests for features, releases and hotfixes, formatting and
