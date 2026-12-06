@@ -1,18 +1,18 @@
 Package: bitbucket-cli
-Version: 0.18.7-1
+Version: 0.19.0-1
 Architecture: arm64
 Maintainer: Gildas Cherruel <gildas@breizh.org>
-Installed-Size: 35979
+Installed-Size: 36670
 Replaces: bitbucket-cli
 Provides: bitbucket-cli
 Homepage: https://github.com/gildas/bitbucket-cli
 Priority: extra
 Section: default
-Filename: pool/main/b/bitbucket-cli/bitbucket-cli_0.18.7-1_arm64.deb
-Size: 18359368
-SHA256: 2c8cfd66db8e41baf9b081d46b766d8b2a5965ffcfa6540ebee6285e426d30be
-SHA1: 976084bb76bb62ad288a352f67a31ba37aa211f5
-MD5sum: dc5d030f8b3fc5a6aae368b1ebbbc19d
+Filename: pool/main/b/bitbucket-cli/bitbucket-cli_0.19.0-1_arm64.deb
+Size: 18738478
+SHA256: 66643c6597b8700ed4248ff896581c1497e4b60cd897a7e79f34c650a612d3f7
+SHA1: 30098cb42f2eb98e2e51a70c4f89f1b5d004d2a7
+MD5sum: cf87a7a75f91e8b4fb3b57da6f9e2d63
 Description: The Bitbucket Command Line Interface brings the power of the Bitbucket
  platform to your command line. Creating and merging Pull Requests, cloning
  repositories, and more are now just a few keystrokes away.

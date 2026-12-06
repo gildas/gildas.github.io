@@ -5,35 +5,35 @@ Origin: gildas
 Label: gildas
 Suite: stable
 Codename: stable
-Date: Sat, 05 Dec 2026 13:09:53 UTC
+Date: Sun, 06 Dec 2026 03:44:25 UTC
 Architectures: amd64 arm64
 Components: main
 Description: gildas APT repository
 MD5Sum:
- b44dee676bf91659e0c5cfe27d59f35c 2064 main/binary-amd64/Packages
- 9dc2cccbfdbab052f38c4ef2072aa7cd 972 main/binary-amd64/Packages.gz
+ 02dbf5594a02dcaf0b8c19e7573194a4 2064 main/binary-amd64/Packages
+ 213ce6db4800dde96f9e77727c7d54f5 972 main/binary-amd64/Packages.gz
  b61be22c65cb11afbe3b6d52918d7118 116 main/binary-amd64/Release
- e259d08ad8ffba607c3bf92c926ffeae 2064 main/binary-arm64/Packages
- b310acd868b3d3932dc11ba792a29348 972 main/binary-arm64/Packages.gz
+ 01ea7bad8622cff0bec07f774811c24f 2064 main/binary-arm64/Packages
+ d3fe19eb8590f51b4f41a61b307880f0 972 main/binary-arm64/Packages.gz
  c7a43e459b4b379323777d1fb3bd8a75 116 main/binary-arm64/Release
 SHA1:
- fcbcae8d26def83d4b405e9dfd6a4f03beeabf1f 2064 main/binary-amd64/Packages
- 7f44c0a5d480e064b0a62b01362217f7f9b2363c 972 main/binary-amd64/Packages.gz
+ 56a2737af837fd25f2c174d765746e55f38775f5 2064 main/binary-amd64/Packages
+ 62955bc1f13630f8fe6b82c3cbeb40b5da94cae3 972 main/binary-amd64/Packages.gz
  79d9a55166248f783c75e0910053386dd428845c 116 main/binary-amd64/Release
- 7542f8bffd3108d8405acc85d428032114c52e1f 2064 main/binary-arm64/Packages
- 9d3358a252c846eddb41ab23f7cf099b275b2d1c 972 main/binary-arm64/Packages.gz
+ 4b5ddd0cd6c946895f28e460124f7a6dea93b5e4 2064 main/binary-arm64/Packages
+ 98fb3507bce919227525ad0a5a5301ec42f8e6b0 972 main/binary-arm64/Packages.gz
  00990662c14b1c733eb39a60094ffccddaaf864e 116 main/binary-arm64/Release
 SHA256:
- 31c831a6bad3cfe20cc5d9517bf1efdb2c65fff35d7a399ebbfeb3e76c8c43c7 2064 main/binary-amd64/Packages
- bc4d3eca8e9d3cd65ff5ce1ee538e1bdcd08eae11b24050f4c14ffd49f1f5812 972 main/binary-amd64/Packages.gz
+ 23ff863a15114541806b6769478b9385b08018c779a7beb0f36f2bd729fe7620 2064 main/binary-amd64/Packages
+ 478e785e266a689f426d1364e2b862eee914fdffa159d975f139a6318beffebb 972 main/binary-amd64/Packages.gz
  1d38cfc6b4f0ac4013fc008ddc3c7de2e1cbeec1dcb78ce86a91a60b0f559d35 116 main/binary-amd64/Release
- 4059bc449a9dc36e15087122c1604c957d2df7be9d57d1fb80663f62d8378dec 2064 main/binary-arm64/Packages
- a9c8377c02c90412d7a6efaed238ba25538cad95407b729e59c4509124bb4b16 972 main/binary-arm64/Packages.gz
+ 2390233f1fac596cca5324080b1a20a342ea367f5c788e872fae05562128ae16 2064 main/binary-arm64/Packages
+ 2160df2d4f5b1fbdd328fd50bf6e0761c9cb35f00f8dcfc9043976e74b88e58e 972 main/binary-arm64/Packages.gz
  8c257cbeb76d83e47eae8053c31f9e67e4ae5667ae6a786af4524b015f92a0b0 116 main/binary-arm64/Release
 -----BEGIN PGP SIGNATURE-----
 
-iHUEARYKAB0WIQQP29GNkRRfX7IUJjAAqdyOXpp+AAUCaxQNIQAKCRAAqdyOXpp+
-AKcYAQDPrgfveK8QGMo+FBHklGKRLGYDFcv27pDcCRgLQ83mEgEAzdGGeftoFlBq
-BKVmASA35WXZnqLU7xO0t9qrvSXoNQ8=
-=q9/5
+iHUEARYKAB0WIQQP29GNkRRfX7IUJjAAqdyOXpp+AAUCaxTaGQAKCRAAqdyOXpp+
+AEIWAP9kQrpK8EI+kby7DK5fjp9N2OlLg0uMR6bverDLlyHsyAD9EkbvxPrN1j/I
+rNtts2hLeqhzQn5sr8IehzF5QLfxGAY=
+=j+kT
 -----END PGP SIGNATURE-----
